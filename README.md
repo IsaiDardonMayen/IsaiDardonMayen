@@ -71,8 +71,7 @@
 
 <div align="center">
 
-<a name="n23"><img src="https://github-readme-stats.vercel.app/api?username=IsaiDardonMayen&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="Stats"/></a>
-<a name="n24"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IsaiDardonMayen&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Lenguajes"/></a>
+<a name="n23"><img src="https://raw.githubusercontent.com/IsaiDardonMayen/IsaiDardonMayen/output/stats.svg" height="180" alt="Estadísticas de GitHub"/></a>&nbsp;&nbsp;<a name="n24"><img src="https://raw.githubusercontent.com/IsaiDardonMayen/IsaiDardonMayen/output/langs.svg" height="180" alt="Lenguajes más usados"/></a>
 
 <a name="n25"><img src="https://github-readme-streak-stats.herokuapp.com/?user=IsaiDardonMayen&theme=tokyonight&hide_border=true" alt="Racha"/></a>
 
