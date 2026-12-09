@@ -196,8 +196,11 @@ label("lbl-devops.svg", "DevOps, nube y herramientas")
 
 # ───────────────────────── PROYECTOS ─────────────────────────
 # Personales (agrega aquí los nuevos)
+card("card-repocheck.svg", "Proyecto personal", "RepoCheck",
+     "Revisa la seguridad de tu repo antes de publicarlo. Gratis, en tu navegador.",
+     ["Angular", "TypeScript"], CYAN)
 card("card-personal-next.svg", "Proyecto personal", "Próximamente",
-     "Mi primer proyecto personal está en construcción.",
+     "Mi siguiente proyecto personal está en construcción.",
      ["EN DESARROLLO"], CYAN, dashed=True)
 
 # Universitarios
