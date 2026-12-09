@@ -200,7 +200,7 @@ card("card-repocheck.svg", "Proyecto personal", "RepoCheck",
      "Revisa la seguridad de tu repo antes de publicarlo. Gratis, en tu navegador.",
      ["Angular", "TypeScript"], CYAN)
 card("card-personal-next.svg", "Proyecto personal", "Próximamente",
-     "Mi siguiente proyecto personal está en construcción.",
+     "Estoy trabajando en un nuevo proyecto personal. Muy pronto más novedades.",
      ["EN DESARROLLO"], CYAN, dashed=True)
 
 # Universitarios
